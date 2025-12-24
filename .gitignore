@@ -1,0 +1,24 @@
+# Datasets (Too large for git)
+Apparel/
+Product/
+Output/
+debug_data/
+
+# Build Artifacts
+build/
+dist/
+Final_App/
+ImageClassifier.spec
+*.app
+Distribution/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.DS_Store
+
+# Note: Keeping the trained model because it's reasonably small (25MB) 
+# and useful for running the app without retraining.
